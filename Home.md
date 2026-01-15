@@ -3,4 +3,4 @@
 ## 使用方法及び注意事項
 
 webページ中央に表示されるコメントバーに名前を書き込み、バーの右側の「診断する」ボタンを押すと入力した文字に<br>応じた診断結果が表示されます。
-<br>[webページにアクセス](https://king27783.github.io/assessment/assessment.html)
+<b><br>[webページにアクセス](https://king27783.github.io/assessment/assessment.html)<b/>
